@@ -1,0 +1,24 @@
+h1{
+    margin-left: 5%;
+}
+mat-dialog-content img {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0;
+    align-items: center;
+    display: flex;
+    margin-top: 5%;
+  }
+
+  mat-dialog-content {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .mapTitle{
+    margin-top: 5%;
+    font-weight: bold;
+  }
+
+
+

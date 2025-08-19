@@ -1,0 +1,15 @@
+<h1 mat-dialog-title>{{nation.Name}}</h1>
+<mat-dialog-content>
+    <p><strong>Code:</strong> {{ nation.Code }}</p>
+    <p><strong>Continent:</strong> {{ nation.Continent }}</p>
+    <p><strong>Region:</strong> {{ nation.Region }}</p>
+    <p><strong>Surface Area:</strong> {{ nation.SurfaceArea }}</p>
+    <p><strong>Population:</strong> {{ nation.Population }}</p>
+    <p class="mapTitle">Map</p>
+    <img [src]="getMapImage(nation.Code)" alt="{{ nation.Name }} map">
+    <p><strong>Major Cities</strong></p>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+    <button mat-button mat-dialog-close>Close</button>
+</mat-dialog-actions>

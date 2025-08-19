@@ -1,0 +1,35 @@
+mat-toolbar {
+    color: #fff;
+    background-color: #4a9af5eb;
+    margin-bottom: 1%;
+    /* default colour is neutral */
+}
+
+mat-toolbar-row {
+    justify-content: center;
+}
+
+.example-spacer {
+    flex: 1 1 0;
+}
+
+/*  */
+
+.gridblock {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+  }
+  
+  mat-toolbar {
+    justify-content: center;
+  }
+  
+  mat-card {
+    cursor: pointer;
+    text-align: center;
+  }
+
+mat-radio-button{
+  padding: 1%;
+}
